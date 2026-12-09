@@ -10,6 +10,11 @@ from modules.quiz import generate_quiz
 from modules.qa import ask_question_rag
 from modules.vector_store import build_index, search_index
 from modules.auth import create_database, register_user, login_user
+st.set_page_config(
+    page_title="StudySphere AI",
+    page_icon="📚",
+    layout="wide"
+)
 
 
 # =====================================================
